@@ -21,7 +21,11 @@ Listas de tareas:
 
 Practicas [Markdown][md].
 
+### Citas
 
+Tal como dijo Abraham Lincoln:
+
+>Es importante aprender a utilizar markdown
 
 
 
