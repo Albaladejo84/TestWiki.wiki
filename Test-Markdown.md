@@ -38,10 +38,16 @@ git add .
 git commit -n "text"
 ```
 
-
 Dentro de un texto ```git init```
 
+### Tablas
 
+Podemos incluir tablas:
+
+| Dia | Examen |
+|:---:|:---:|
+|Lunes|ECMA|
+|Martes|BBDD|
 
 
 [md]:<https://es.wikipedia.org/wiki/Markdown>
