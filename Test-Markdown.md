@@ -28,5 +28,20 @@ Tal como dijo Abraham Lincoln:
 >Es importante aprender a utilizar markdown
 
 
+### Comandos
+
+Si tenemos que utilizar comandos , es util el siguiente formato:
+
+```
+git init
+git add .
+git commit -n "text"
+```
+
+
+Dentro de un texto ```git init```
+
+
+
 
 [md]:<https://es.wikipedia.org/wiki/Markdown>
